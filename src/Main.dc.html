@@ -9,7 +9,7 @@
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@700;900&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700;900&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#ffffff}
 a{color:#1a73e8}a:hover{color:#174ea6}
@@ -21,29 +21,39 @@ a{color:#1a73e8}a:hover{color:#174ea6}
 <main style="flex: 1 1 auto; max-width: 480px; min-width: 0; margin: 0 auto; background: #ffffff; box-shadow: 0 0 0 1px #dadce0">
 
 <!-- カバー写真（集客用） -->
-<div style="position: relative; overflow: hidden; color: #ffffff; background: radial-gradient(120% 70% at 80% 0%, #6b4a12 0%, #1a1206 55%, #0b0803 100%)">
-<div aria-hidden="true" style="position: absolute; inset: 0; background: repeating-linear-gradient(115deg, rgba(255,215,120,0.06) 0 2px, transparent 2px 22px)"></div>
-<span aria-hidden="true" style="position: absolute; top: 70px; right: 40px; width: 6px; height: 6px; border-radius: 50%; background: #ffe7a3; box-shadow: 0 0 12px 4px rgba(255,214,120,0.8)"></span>
-<span aria-hidden="true" style="position: absolute; top: 150px; left: 28px; width: 4px; height: 4px; border-radius: 50%; background: #ffe7a3; box-shadow: 0 0 10px 3px rgba(255,214,120,0.7)"></span>
-<div style="position: relative; padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px">
-<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: #f3cf73">飯塚町・コメダ珈琲の向かい</span>
-<span data-hero-badge style="display: flex; flex-direction: column; align-items: flex-end; flex: none; border: 1px solid #e9c46a; color: #f7e3a6; padding: 3px 8px; border-radius: 8px; line-height: 1.25"><span style="font-size: 10px; font-weight: 700">本日の金相場 {{rateDate}}</span><span style="font-size: 15px; font-weight: 700">{{goldRate}}<span style="font-size: 10px">/g</span></span></span>
+<div style="position: relative; overflow: hidden; color: #ffffff; background: #142850">
+<div style="position: relative; padding: 14px 18px 22px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span style="font-size: 12px; font-weight: 700; color: #ffffff; background: #d7261e; padding: 4px 9px">高崎市飯塚町・コメダ珈琲の向かい</span>
+<span data-hero-badge style="display: flex; flex-direction: column; align-items: flex-end; flex: none; line-height: 1.25"><span style="font-size: 10px; color: #b9c5dc">本日の金相場 {{rateDate}}</span><span style="font-family: 'Dela Gothic One', sans-serif; font-size: 16px; color: #ffffff">{{goldRate}}<span style="font-size: 10px">/g</span></span></span>
 </div>
-<span data-hero-title style="font-family: 'Noto Serif JP', serif; font-size: 36px; font-weight: 900; line-height: 1.2; background: linear-gradient(180deg, #fff6d6 0%, #f3cf73 45%, #b8862b 100%); -webkit-background-clip: text; background-clip: text; color: transparent">ブランド品・金<br>高価買取</span>
-<span style="font-size: 18px; font-weight: 700; line-height: 1.5">他店の査定額、お持ちください。<br><span style="color: #f3cf73">他店に負けない自信があります。</span></span>
-<div data-hero-thumbs style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px"><img src="/_blob/42778c475582aac16dfa0b980ee1de58" alt="シャネルの財布の買取実績" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; border: 2px solid #e9c46a; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.5)"><img src="/_blob/hq-hermes" alt="エルメスのバッグ（イメージ）" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; border: 2px solid #e9c46a; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.5)"><img src="/_blob/hq-vuitton" alt="ルイ・ヴィトンのバッグ（イメージ）" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; border: 2px solid #e9c46a; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.5)"><img src="/_blob/hq-rolex" alt="ロレックスの腕時計（イメージ）" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; border: 2px solid #e9c46a; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.5)"><img src="/_blob/dc532101ae32abd39e568b5cdb87f2c0" alt="金貨＆銀貨の買取実績" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; border: 2px solid #e9c46a; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.5)"></div>
-<div data-hero-campaign data-campaign-until="2026-11-30" style="position: relative; border-radius: 14px; padding: 2px; background: linear-gradient(135deg, #fff2c2, #d4a73c 45%, #fff2c2 70%, #b8862b)">
-<div style="border-radius: 12px; background: linear-gradient(180deg, #2a1d08, #120c03); padding: 12px 14px 14px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center">
-<span style="font-size: 12px; font-weight: 900; letter-spacing: 0.12em; color: #2a1d08; background: linear-gradient(180deg, #f7dd8c, #d4a73c); padding: 3px 12px; border-radius: 999px">11月限定・電話予約特典</span>
-<span style="font-size: 15px; font-weight: 700; color: #ffffff; margin-top: 4px">ご成約で買取金額</span>
-<span style="font-family: 'Noto Serif JP', serif; font-weight: 900; line-height: 1.05; background: linear-gradient(180deg, #fff6d6 0%, #f3cf73 45%, #b8862b 100%); -webkit-background-clip: text; background-clip: text; color: transparent"><span style="font-size: 60px">20%</span><span style="font-size: 34px">UP</span></span>
-<span style="font-size: 13px; font-weight: 700; color: #f7e3a6">（上限1万円・2026年11月30日まで）</span>
-<span style="font-size: 13px; color: #f7e3a6; line-height: 1.5; border-top: 1px dashed rgba(233,196,106,0.6); padding-top: 8px; margin-top: 4px">万が一ご成約にならなくても<br><b style="font-size: 15px; color: #ffffff">コメダ珈琲チケットをプレゼント</b></span>
+<span data-hero-title style="display: block; font-family: 'Dela Gothic One', sans-serif; font-size: 38px; line-height: 1.2; color: #ffffff">ブランド品・金<br>高価買取</span>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">
+<span style="font-size: 16px; font-weight: 900; line-height: 1.6">他店の査定額、お持ちください。<br>他店に負けない自信があります。</span>
+<span aria-hidden="true" style="flex: none; width: 70px; height: 70px; border-radius: 50%; border: 3px solid #ff5a4e; color: #ff5a4e; display: flex; align-items: center; justify-content: center; text-align: center; transform: rotate(-12deg); font-family: 'Dela Gothic One', sans-serif; font-size: 15px; line-height: 1.15">査定<br>無料</span>
 </div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 700; color: #b9c5dc">当店の買取実績（横にスクロールできます）</span>
+<div data-hero-tags style="display: flex; gap: 10px; overflow-x: auto; margin: 0 -18px; padding: 2px 18px 6px; scroll-padding-left: 18px; scroll-snap-type: x mandatory">
+<sc-for list="{{results}}" as="r" hint-placeholder-count="6">
+<div style="flex: 0 0 150px; scroll-snap-align: start; position: relative; background: #ffffff; color: #1a1a1a; padding: 8px 8px 10px; display: flex; flex-direction: column; gap: 3px; clip-path: polygon(16px 0, 100% 0, 100% 100%, 0 100%, 0 16px)">
+<span aria-hidden="true" style="position: absolute; left: 12px; top: 12px; width: 8px; height: 8px; border-radius: 50%; background: #142850; z-index: 1"></span>
+<img src="{{r.img}}" alt="{{r.name}}" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; margin-bottom: 4px">
+<span style="font-size: 11px; color: #5b6475">{{r.cat}}・{{r.date}}</span>
+<span style="font-size: 12px; font-weight: 700; line-height: 1.4; min-height: 34px">{{r.name}}</span>
+<span style="font-family: 'Dela Gothic One', sans-serif; font-size: 20px; color: #d7261e; line-height: 1.1">{{r.price}}</span>
 </div>
-<span data-hero-note style="font-size: 12px; color: #e8dcc0">※写真の一部はイメージです。予約不要・駐車場6台・定休日なし ／ コメダ特典は2026年12月末まで</span>
-<a href="tel:0273641619" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; border-radius: 999px; background: linear-gradient(180deg, #f7dd8c, #d4a73c); color: #3b2604; text-decoration: none; font-size: 16px; font-weight: 700; box-shadow: 0 4px 14px rgba(0,0,0,0.4)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><span data-campaign-only>電話で予約する（買取金額20%UP）</span><span data-campaign-alt hidden>電話で金額を聞く（無料）</span></a>
+</sc-for>
+</div>
+<span style="font-size: 11px; color: #b9c5dc">※当時の相場・状態による金額です。</span>
+</div>
+<div data-hero-thumbs style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px"></div>
+<a href="tel:0273641619" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 64px; border-radius: 6px; background: #d7261e; color: #ffffff; text-decoration: none; box-shadow: 0 4px 0 #8a130e"><span style="display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 900"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>電話で金額を聞く（無料）</span><span style="font-size: 12px">027-364-1619・10:00〜18:00・定休日なし</span></a>
+<div style="display: flex; align-items: center; gap: 10px; border: 1px dashed #b9c5dc; padding: 10px 12px">
+<span style="flex: none; font-family: 'Dela Gothic One', sans-serif; font-size: 13px; line-height: 1.2; color: #142850; background: #ffffff; padding: 6px 8px; text-align: center">来店<br>特典</span>
+<span style="font-size: 13px; line-height: 1.55">査定だけでも<b style="font-size: 15px">コメダ珈琲チケット</b>をプレゼント<br><span style="font-size: 11px; color: #b9c5dc">2026年12月末まで・ご売却なしでも対象</span></span>
+</div>
+<span data-hero-note style="font-size: 11px; color: #b9c5dc">※写真の一部はイメージです。予約不要・駐車場6台・定休日なし</span>
 </div>
 </div>
 
@@ -97,7 +107,6 @@ a{color:#1a73e8}a:hover{color:#174ea6}
 <span style="font-size: 13px; padding: 4px 12px; border: 1px solid #dadce0; border-radius: 8px">査定無料</span>
 <span style="font-size: 13px; padding: 4px 12px; border: 1px solid #dadce0; border-radius: 8px">予約不要</span>
 <span style="font-size: 13px; padding: 4px 12px; border: 1px solid #dadce0; border-radius: 8px">出張料0円</span>
-<span style="font-size: 13px; padding: 4px 12px; border: 1px solid #dadce0; border-radius: 8px">遺品整理士在籍</span>
 </div>
 </section>
 
@@ -275,7 +284,7 @@ a{color:#1a73e8}a:hover{color:#174ea6}
 
 <!-- 下部固定ボタン -->
 <nav aria-label="お問い合わせ" style="position: sticky; bottom: 0; background: #ffffff; border-top: 1px solid #dadce0; padding: 10px 12px; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 6px">
-<a href="tel:0273641619" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 52px; border-radius: 14px; background: #1a73e8; color: #ffffff; text-decoration: none; line-height: 1.2"><span style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><span data-campaign-only>電話予約で20%UP</span><span data-campaign-alt hidden>電話で無料査定</span></span><span style="font-size: 11px; opacity: 0.9">10:00〜18:00・定休日なし</span></a>
+<a href="tel:0273641619" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 52px; border-radius: 14px; background: #1a73e8; color: #ffffff; text-decoration: none; line-height: 1.2"><span style="display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>電話で無料査定</span><span style="font-size: 11px; opacity: 0.9">10:00〜18:00・定休日なし</span></a>
 <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E8%B2%B7%E5%8F%96%E5%B0%82%E9%96%80%E5%BA%97%20%E3%81%95%E3%81%99%E3%81%8C%E3%82%84%E9%AB%98%E5%B4%8E%E9%A3%AF%E5%A1%9A%E5%BA%97" style="display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 14px; border: 1px solid #dadce0; color: #1a73e8; text-decoration: none; font-size: 14px; font-weight: 500">経路</a>
 <a href="{{lineUrl}}" style="display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 14px; border: 1px solid #dadce0; color: #1a73e8; text-decoration: none; font-size: 14px; font-weight: 500">LINE査定</a>
 </nav>

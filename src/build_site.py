@@ -79,17 +79,20 @@ def render_body(V, template=TEMPLATE, prefix=''):
     # live open/closed status instead of a fixed 「営業中」
     body = body.replace('font-weight: 500">営業中</span>', 'font-weight: 500" data-open>営業中</span>')
     body = body.replace(' · 18:00 に営業終了 · 定休日なし', ' <span data-open-note>· 18:00 に営業終了</span> · 定休日なし')
-    # 色をトップ（黒×ゴールド）に合わせる：Googleマップ風の青をゴールド系に置き換える
+    # 色をトップ（紺×朱）に合わせる：Googleマップ風の青を置き換える
     for a, b2 in [
-        ('background: #1a73e8; color: #ffffff', 'background: linear-gradient(180deg, #f7dd8c, #d4a73c); color: #3b2604'),
-        ('background: #1a73e8', 'background: #b8862b'),
-        ('border-bottom: 3px solid #1a73e8', 'border-bottom: 3px solid #b8862b'),
-        ('color: #1a73e8', 'color: #8a5f10'),
-        ('stroke="#1a73e8"', 'stroke="#b8862b"'),
-        ('#e8f0fe', '#fbf3e0'),
-        ('#174ea6', '#6b4a07'),
-        ('#c8285e', '#8f1d2c'),
-        ('border: 1px solid #dadce0; color: #8a5f10', 'border: 1px solid #d9c08a; color: #8a5f10'),
+        ('background: #1a73e8; color: #ffffff', 'background: #d7261e; color: #ffffff'),
+        ('background: #1a73e8', 'background: #d7261e'),
+        ('border-bottom: 3px solid #1a73e8', 'border-bottom: 3px solid #d7261e'),
+        ('color: #1a73e8', 'color: #142850'),
+        ('stroke="#1a73e8"', 'stroke="#d7261e"'),
+        ('#e8f0fe', '#f1f4f9'),
+        ('#fef7e0', '#f1f4f9'),
+        ('#174ea6', '#142850'),
+        ('#c8285e', '#d7261e'),
+        ('#2b1a12', '#142850'),
+        ('#e8457a', '#d7261e'),
+        ('<span style="font-size: 11px; letter-spacing: 0.35em; color: #d9a86c; font-weight: 700">SPECIAL GIFT</span>', ''),
     ]:
         body = body.replace(a, b2)
     # mark CTA links for conversion tracking
@@ -156,26 +159,36 @@ def make_page(body, title, desc, url):
 <meta property="og:url" content="{url}">
 <link rel="canonical" href="{url}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@700;900&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700;900&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <style>
-body{{margin:0;background:#1a1206}}
-a{{color:#8a5f10}}a:hover{{color:#6b4a07}}
+body{{margin:0;background:#142850}}
+a{{color:#142850}}
 img{{max-width:100%}}
-/* 下の部分：白地に金の細線。見出しは明朝体でトップとそろえる */
-main{{background:#ffffff !important;box-shadow:none !important;color:#2b2418}}
-main > section{{border-bottom:none !important;padding:32px 22px !important}}
-main > section + section{{border-top:1px solid #eadfc8}}
-main > section h2{{font-family:'Noto Serif JP',serif !important;font-size:22px !important;font-weight:700 !important;color:#2a1d08;letter-spacing:.04em;line-height:1.4}}
-main > section h2::after{{content:"";display:block;width:32px;height:2px;margin-top:10px;background:linear-gradient(90deg,#d4a73c,#f3dca0)}}
-main h1{{font-family:'Noto Serif JP',serif !important;font-weight:700 !important;font-size:22px !important;color:#2a1d08}}
+/* 紺×朱×白。見出しと金額は太いゴシック（Dela Gothic One）、本文は Zen Kaku Gothic New */
+main{{background:#ffffff !important;box-shadow:none !important;color:#1a1a1a;font-family:'Zen Kaku Gothic New','Noto Sans JP',sans-serif}}
+main > section{{border-bottom:none !important;padding:34px 20px !important}}
+main > section + section{{border-top:1px solid #e3e8f0}}
+main > section h2{{font-family:'Dela Gothic One',sans-serif !important;font-size:24px !important;font-weight:400 !important;color:#142850;line-height:1.35;letter-spacing:.02em}}
+main h1{{font-family:'Dela Gothic One',sans-serif !important;font-weight:400 !important;font-size:22px !important;color:#142850}}
 main p,main details p{{font-size:15px !important;line-height:1.85 !important}}
-main summary{{font-size:16px !important;padding:6px 0}}
+main summary{{font-size:16px !important;font-weight:700 !important;padding:6px 0}}
 nav[aria-label="ページ内メニュー"]{{display:none !important}}
-#reviews,#items{{background:#fbf8f1}}
-main > section > div[style*="border-radius: 12px"],main details{{border-color:#eadfc8 !important}}
+[data-hero-thumbs]:empty{{display:none}}
+[data-hero-tags]::-webkit-scrollbar{{display:none}}
+#reviews,#items,#brands{{background:#f1f4f9}}
+main a[style*="border-radius: 999px"]{{border-radius:6px !important}}
+main a[style*="background: #d7261e"]{{box-shadow:0 3px 0 #8a130e}}
+main > section > div[style*="border-radius: 12px"],main details{{border-color:#e3e8f0 !important}}
+#results > div > div{{border-radius:0 !important;border-color:#e3e8f0 !important}}
+#results span[style*="color: #d7261e"],#prices strong{{font-family:'Dela Gothic One',sans-serif !important;font-weight:400 !important}}
+#results{{display:none}}
+#reviews span[style*="font-size: 48px"]{{font-family:'Dela Gothic One',sans-serif !important;color:#142850}}
+#brands span[style*="font-size: 15px"]{{font-family:'Dela Gothic One',sans-serif !important;font-weight:400 !important;color:#142850}}
+#brands > div > div{{background:#ffffff;border-color:#d5dce8 !important;border-radius:4px !important}}
 nav[aria-label="お店へのアクション"]{{border-bottom:none !important;padding-bottom:22px !important}}
-nav[aria-label="お問い合わせ"]{{background:#120c03 !important;border-top:1px solid #6b4a12 !important}}
-nav[aria-label="お問い合わせ"] a:not([data-cv="tel"]){{background:transparent !important;border:1px solid #b8862b !important;color:#f3dca0 !important}}
+nav[aria-label="お問い合わせ"]{{background:#142850 !important;border-top:none !important}}
+nav[aria-label="お問い合わせ"] a{{border-radius:6px !important}}
+nav[aria-label="お問い合わせ"] a:not([data-cv="tel"]){{background:transparent !important;border:1px solid #6f80a3 !important;color:#ffffff !important}}
 </style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {gtag}
